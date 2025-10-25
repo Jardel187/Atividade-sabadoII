@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ativade</title>
+</head>
+<body>
+    
+    <h1 id="titulo">Música</h1>
+    <ul>
+        <li class="item">POP</li>
+        <li class="item">ROCK</li>
+        <li class="item">MbP</li>
+    </ul>
+
+    
+    
+    <span id="displayNumero">0</span>
+    <button id="somar">+</button>
+    <button id="subtrair">-</button>
+
+
+    <script>
+      
+      let titulo = document.getElementById("titulo")
+      console.log(titulo)
+ 
+       titulo.textContent = "Novo titulo "
+       titulo.innerHTML += "<sub> teste </sub>"
+
+
+       let item = document.getElementsByClassName("item")
+       
+      
+       aqui()
+
+       function aqui() {
+        for(let index=0 ; index < item.length ; index++) {
+        item[index].textContent = "novo " + index
+        
+        item[index].addEventListener("click" , function(){
+            if(item[index].style.color == "blue") {
+                item[index].style.color = "black"
+
+            } else {
+                item[index].style.color = "blue"
+
+            }
+        })
+        
+        }
+       }
+
+
+    </script>
+
+</body>
+</html>
